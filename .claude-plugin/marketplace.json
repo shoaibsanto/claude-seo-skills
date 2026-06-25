@@ -1,0 +1,18 @@
+{
+  "name": "claude-seo-skills",
+  "owner": {
+    "name": "shoaibsanto",
+    "url": "https://github.com/shoaibsanto"
+  },
+  "metadata": {
+    "description": "Shareable SEO skills marketplace for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "37 SEO skills: audits, technical, schema, content/E-E-A-T, GEO/AI search, local & maps, backlinks, programmatic, Backlinko & Beyond-SEO playbooks."
+    }
+  ]
+}

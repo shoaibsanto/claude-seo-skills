@@ -1,0 +1,8 @@
+# Local Claude config / working project folders — not part of the shared skills plugin
+.claude/
+BITM/
+NSDA/
+Trainer_Recruitment_TSS/
+getmyfollow-schema/
+personal-fund-tracker/
+seo-data/

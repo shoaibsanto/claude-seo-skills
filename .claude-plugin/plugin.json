@@ -1,0 +1,10 @@
+{
+  "name": "seo-skills",
+  "description": "Comprehensive SEO skills collection for Claude Code: full site audits, technical SEO, schema, content/E-E-A-T, GEO/AI search, local & maps, backlinks, programmatic SEO, plus Backlinko and Beyond-SEO playbooks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "shoaibsanto"
+  },
+  "homepage": "https://github.com/shoaibsanto/claude-seo-skills",
+  "license": "MIT"
+}

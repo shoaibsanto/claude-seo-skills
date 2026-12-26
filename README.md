@@ -44,6 +44,10 @@ User-level skills in `~/.claude/skills/` are available in every project on that 
 - **Backlinko playbooks** — `backlinko-*` (keyword research, content, link building, local, ecommerce, AI search, affiliate, marketing, research)
 - **Beyond-SEO** — `beyond-seo` (audit, AEO/GEO, entity SEO, reputation, industry playbooks)
 
+## Checklists
+
+- [Topical authority checklist for local SEO (Bengali, .xlsx)](checklists/topical-authority-checklist-bn.xlsx): 25 tasks with status, owner and proof columns. Keep one copy per site.
+
 ## License
 
 MIT
